@@ -1,0 +1,10 @@
+[extend]
+useDefault = true
+
+[allowlist]
+    # regexTarget = "line" Doesn't work in 8.12 used by github actions
+
+    regexes = [
+      '''http:\/\/0.0.0.0:8201\/v1\/data\/secret\/A\/B\/C\/D\/Db''',            # Not actually a secret
+      '''http:\/\/0.0.0.0:8201\/v1\/secret\/data\/decrypted\/A\/B\/C\/D\/Db''', # Not actually a secret
+    ]
