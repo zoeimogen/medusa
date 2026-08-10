@@ -1,25 +1,55 @@
+# Ignore everything
+*
+/**/*
+
+# Re-allow directories to be traversed
+!*/
+!/**/
+
+# SECTION Allow list
+
+# Git control files
+!.git*
+!.github/**
+!CODEOWNERS
+!gitleaks.yml
+
+# Code files
+!**/*.go
+
+# Script files
+!scripts/*.sh
+!scripts/*.yml
+
+# Build files
+!Makefile
+!Dockerfile
+!go.sum
+!go.mod
+!.goreleaser.yml
+!LICENSE
+
+# Asset files
+!assets/**/*.png
+
+# Test files
+!test/data/*.yaml
+!test/data/*.json
+
+# Documentation files
+!**/*.md
+!docs/examples/**/*.yaml
+
+# !SECTION
+
+# SECTION Exclude list
+
 **/.DS_Store
-
-# Binaries for programs and plugins
-*.exe
-*.exe~
-*.dll
-*.so
-*.dylib
-*.pem
-medusa
-bin/
-
-# Test binary, built with `go test -c`
-*.test
-
-# Output of the go coverage tool, specifically when used with LiteIDE
-*.out
-
-# Dependency directories (remove the comment below to include it)
-# vendor/
-
-# Local config files
+**/.claude
+**/.vscode
+.idea/
 .env
 ./*.json
 ./*.yaml
+
+# !SECTION
